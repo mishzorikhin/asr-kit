@@ -26,3 +26,4 @@ hf-cache/
 htmlcov/
 .pytest_cache/
 
+dist/
